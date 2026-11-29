@@ -4,41 +4,41 @@ updates:
     directory: "/"
     schedule:
       interval: cron
-      cronjob: "0 20 * * 0"
+      cronjob: "20 0 2 2,5,8,11 *"
       timezone: Etc/UTC
-  - package-ecosystem: docker
-    directories:
-      - "/caddy"
-    groups:
-      minor:
-        update-types:
-          - minor
-          - patch
-      major:
-        update-types:
-          - major
-    allow:
-      - dependency-type: all
-    schedule:
-      interval: cron
-      cronjob: "0 20 * * 0"
-      timezone: Etc/UTC
-    open-pull-requests-limit: 10
-  - package-ecosystem: docker-compose
-    directories:
-      - "/caddy"
-    groups:
-      minor:
-        update-types:
-          - minor
-          - patch
-      major:
-        update-types:
-          - major
-    allow:
-      - dependency-type: all
-    schedule:
-      interval: cron
-      cronjob: "0 20 * * 0"
-      timezone: Etc/UTC
-    open-pull-requests-limit: 10
+  # - package-ecosystem: docker
+  #   directories:
+  #     - "/caddy"
+  #   groups:
+  #     minor:
+  #       update-types:
+  #         - minor
+  #         - patch
+  #     major:
+  #       update-types:
+  #         - major
+  #   allow:
+  #     - dependency-type: all
+  #   schedule:
+  #     interval: cron
+  #     cronjob: "40 0 2 2,5,8,11 *"
+  #     timezone: Etc/UTC
+  #   open-pull-requests-limit: 10
+  # - package-ecosystem: docker-compose
+  #   directories:
+  #     - "/caddy"
+  #   groups:
+  #     minor:
+  #       update-types:
+  #         - minor
+  #         - patch
+  #     major:
+  #       update-types:
+  #         - major
+  #   allow:
+  #     - dependency-type: all
+  #   schedule:
+  #     interval: cron
+  #     cronjob: "0 0 2 2,5,8,11 *"
+  #     timezone: Etc/UTC
+  #   open-pull-requests-limit: 10
